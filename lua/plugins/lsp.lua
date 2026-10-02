@@ -11,8 +11,7 @@ return {
       perlnavigator = {
         settings = {
           perlnavigator = {
-            includeLib = true,
-            includePaths = { "WCN/lib", "WCN/t/lib" },
+            includePaths = { "/home/scott/dev/vX/WCN/lib", "/home/scott/dev/vX/WCN/t/lib" },
             perlcriticEnabled = false,
             perlParams = { "-T" },
           },

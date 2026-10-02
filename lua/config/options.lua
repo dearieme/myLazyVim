@@ -9,7 +9,7 @@ vim.g.autoformat = false -- Disable autoformat
 local opt = vim.opt
 
 opt.mouse = "" -- Mouse gets in the way
-opt.path:append("lib,t/lib") -- Help 'gf' find Perl libs
+opt.path:append("/home/scott/dev/vX/WCN/lib,/home/scott/dev/vX/WCN/t/lib") -- Help 'gf' find Perl libs
 opt.relativenumber = false -- I like actual line numbers
 opt.spelllang = "gd,en_gb" -- Gàidhlig and Proper English
 opt.swapfile = false -- Always have git
